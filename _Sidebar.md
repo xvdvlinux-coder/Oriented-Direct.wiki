@@ -1,4 +1,4 @@
-### **Oriented-Direct v1.3.0**
+### **Oriented-Direct v1.4.0**
 * [[Home]]
 
 ---
@@ -8,6 +8,7 @@
 * [[Project Setup (package.json)|Home#3-project-configuration-packagejson--ospjson]]
 * [[Dev Server (ospc dev)|Home#2-compiler-installation-and-cli-reference]]
 * [[Production Bundling (--public)|Home#2-compiler-installation-and-cli-reference]]
+* [[Source Maps Integration (-s)|Home#2-compiler-installation-and-cli-reference]]
 
 ---
 
@@ -17,7 +18,7 @@
 * [[Control Flow (unless / match)|Home#43-control-flow-and-pattern-matching]]
 * [[Loops (C-Style, Range & In)|Home#44-iteration-constructs]]
 * [[Sealed Structs & Classes|Home#45-sealed-structs-and-classes]]
-* [[Pipeline Operator |Home#46-pipeline-operator-]]
+* [[Pipeline Operator (\|>)|Home#46-pipeline-operator-]]
 
 ---
 
@@ -28,14 +29,14 @@
 
 ---
 
-### **Architecture & Modules**
-* [[Multi-Module Bundling|Home#6-multi-module-development-rules-and-best-practices]]
-* [[Hoisting & Export Guidelines|Home#61-function-hoisting-and-export-guidelines]]
-* [[WebGL & Three.js 3D|Home#71-webgl-and-hardware-accelerated-3d-graphics-threejs]]
-* [[Web Audio API Synthesizer|Home#72-web-audio-api-and-real-time-signal-synthesis]]
+### **Architecture & Ecosystem**
+* [[Multi-Module Bundler|Home#6-multi-module-development--source-maps-architecture]]
+* [[Source Maps Engine (Base64-VLQ)|Home#62-base64-vlq-differential-delta-state-machine]]
+* [[WebGL & Three.js 3D|Home#71-webgl-threejs--touch-gestures-for-smartphones]]
+* [[Web Audio API Synthesizer|Home#72-web-audio-api--mobile-autoplay-policy-unlock]]
 
 ---
 
-### **Guides & Standards**
+### **Verification & Standards**
 * [[Anti-Patterns & Pitfalls|Home#8-anti-patterns-and-troubleshooting-guide]]
-* [[Performance & Token Metrics|Home#9-performance-metrics]]
+* [[Fuzzing & Quality Metrics|Home#9-verification-fuzzing--quality-metrics]]
