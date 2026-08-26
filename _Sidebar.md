@@ -1,5 +1,5 @@
 ### **Oriented-Direct v1.4.0**
-* [[Home]]
+* [[Home v1.4.0]]
 
 ---
 
