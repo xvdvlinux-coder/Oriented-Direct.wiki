@@ -4,12 +4,12 @@
 
 **Oriented-Direct (`.osp`) Programming Language** — *Zero-Overhead, High-Performance Web & Node.js Platform*
 
-[Documentation](Home) | [CLI Reference](Home#2-compiler-installation-and-cli-reference) | [Syntax Guide](Home#4-language-grammar-and-syntax-reference) | [Directives Reference](Home#5-directives-reference--macro-system) | [GitHub Repository](https://github.com/xvdvlinux-coder/Oriented-Direct/)
+[Documentation](Home) | [CLI Reference](Home#2-compiler-installation-and-cli-reference) | [Syntax Guide](Home#4-language-grammar-and-syntax-reference) | [Source Maps](Home#62-base64-vlq-differential-delta-state-machine) | [Directives](Home#5-directives-reference--macro-system) | [GitHub Repository](https://github.com/)
 
 ```text
-Quick Start: ospc dev (Local Server) | ospc build --public (Production Bundle)
+Quick Start: ospc dev (Local Dev Server) | ospc build --public --sourcemap (Production Bundle with Source Maps)
 ```
 
-*Maintained under the Open Source Initiative. Oriented-Direct Compiler (`ospc`) Version 1.3.0.*
+*Maintained under the Open Source Initiative. Oriented-Direct Compiler (`ospc`) Version 1.4.0.*
 
 </div>
